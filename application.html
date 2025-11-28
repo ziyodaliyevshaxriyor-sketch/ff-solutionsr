@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Driver Application — FF Solution</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="site-header small">
+  <img src="logo.png" class="logo">
+  <div class="brand">
+    <div class="brand-title">CDL A Driver Application</div>
+  </div>
+</header>
+
+<main class="container">
+<section class="card">
+  <h2>CDL A Driver Application</h2>
+  <p>Fill the form completely. Upload CDL Front/Back and Medical Card. All emails go directly to: <b>shaxriyor.z@icloud.com</b></p>
+
+  <form action="https://formsubmit.co/shaxriyor.z@icloud.com" method="POST" enctype="multipart/form-data">
+
+    <input type="hidden" name="_subject" value="NEW CDL APPLICATION — FF SOLUTION">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_confirmation" value="Your application has been received! We will contact you shortly.">
+
+    <h3>👤 Company Driver Profile</h3>
+
+    <label>Full Name 👤<input type="text" name="Full Name" required></label>
+    <label>Phone 📞<input type="tel" name="Phone" required></label>
+    <label>Email 📧<input type="email" name="Email" required></label>
+    <label>Website / Social Link 🌐<input type="text" name="Social Link"></label>
+
+    <label>OTR Experience (Years) 📆<input type="number" name="Experience (Years)" min="0" required></label>
+    <label>Weekly Miles 📊<input type="number" name="Weekly Miles"></label>
+    <label>ELD — Agreed? 📝
+      <select name="ELD Agreed">
+        <option value="Yes">Yes</option>
+        <option value="No">No</option>
+      </select>
+    </label>
+
+    <label>Home Time ⏱️<input type="text" name="Home Time" value="4 weeks on | 3–4 days off"></label>
+
+    <label>Pay Type 💵<input type="text" name="Pay"></label>
+    <label>Escrow 💰<input type="text" name="Escrow" value="$2,500 ($250/week)"></label>
+
+    <label>Trailer Type 🚚<input type="text" name="Trailer Type" value="Dry Van / Reefer"></label>
+
+    <label>Amazon Experience 📦<input type="text" name="Amazon Experience"></label>
+    <label>Last Company 🏢<input type="text" name="Last Company"></label>
+
+    <label>Location 📍<input type="text" name="Location"></label>
+    <label>ZIP Code 📚<input type="text" name="Zip Code"></label>
+
+    <label>Violations ⚠️<input type="text" name="Violations"></label>
+
+    <label>Ready Date 🚦<input type="text" name="Ready Date"></label>
+
+    <label>Referred By 🧑‍💼<input type="text" name="Referred By" value="Shane"></label>
+
+    <h3>📎 Upload Documents (Required)</h3>
+
+    <label>CDL Front (Upload)<input type="file" name="CDL Front" accept="image/*,application/pdf" required></label>
+    <label>CDL Back (Upload)<input type="file" name="CDL Back" accept="image/*,application/pdf" required></label>
+    <label>Medical Card (Upload)<input type="file" name="Medical Card" accept="image/*,application/pdf" required></label>
+
+    <br><br>
+    <button type="submit" class="btn-apply">Submit Application</button>
+
+  </form>
+
+  <p class="note">After submitting, you will receive a confirmation message.</p>
+</section>
+</main>
+
+</body>
+</html>
